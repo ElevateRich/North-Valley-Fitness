@@ -1,6 +1,6 @@
 # North Valley Fitness funnels: status and next steps
 
-Last updated: 2026-11-04
+Last updated: 2026-12-01
 
 ## Where the real build is
 
@@ -24,6 +24,17 @@ Last updated: 2026-11-04
 - Funnel videos hidden and Meta campaign paused until Jon re-records the videos.
 - End date: 14 December 2026 (Mike told Jon; Jon confirmed to Rich on 3 Nov). Awaiting Mike's confirmation given the pause; not yet shown on the page.
 
+## Call log
+
+### 1 Dec 2026: Rich & Tom internal call
+
+- The Black Friday offer is still **not live** (funnel page is up, but the Meta campaign is paused).
+- Jon says he uploaded new funnel videos, but a check shows the files haven't changed (still the 1 Nov versions), so this is **not done**.
+- Still waiting on the Black Friday ad creative.
+- Only the Starter Pack is running. No word from Jon, Mike or the club managers.
+- Jon is back this week; Rich has a call with him. Offer was due to end **14 Dec**: confirm whether it's extended given the late launch.
+- Nothing needed from Tom.
+
 ## Who has Cloudflare access
 
 - Tom (on holiday).
@@ -31,13 +42,15 @@ Last updated: 2026-11-04
 
 ## Go-live checklist
 
-1. [ ] NVF adds the DNS record: `CNAME join -> clients.elevate-pages.com` (DNS only / grey cloud).
-2. [ ] **Rich sends Jane the instructions below** (can be done before or after step 1).
-3. [ ] Hostname shows Active in Cloudflare.
-4. [ ] Test both funnels on the real domain with a TEST lead:
+Done (Nov 2026): both funnels are live on join.northvalleyfitness.com.
+
+1. [x] NVF adds the DNS record: `CNAME join -> clients.elevate-pages.com` (DNS only / grey cloud).
+2. [x] **Rich sends Jane the instructions below** (can be done before or after step 1).
+3. [x] Hostname shows Active in Cloudflare.
+4. [x] Test both funnels on the real domain with a TEST lead:
    - https://join.northvalleyfitness.com (Starter Pack)
    - https://join.northvalleyfitness.com/nvf-bf (Black Friday)
-5. [ ] Point the Meta ads at the live addresses.
+5. [x] Point the Meta ads at the live addresses.
 
 ## Instructions to send Jane
 
@@ -56,4 +69,4 @@ Last updated: 2026-11-04
 - Black Friday: confirm the free PT session, the offer end date, and whether the form should ask Basic or Lifestyle.
 - Meta ad creatives from NVF.
 - NVF to confirm every lead in the leak spreadsheet has been called.
-- Where the team finds leads in Zenoti: TBC from the John call transcript.
+- Where the team finds leads in Zenoti: guest check-in, searched by the lead's email (found on the Jon call). Opportunities search is the backup.
