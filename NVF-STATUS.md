@@ -83,7 +83,9 @@ Last updated: 2026-12-03
 
 **Questions for the clubs:** how are they getting on with leads, what do leads say on the phone, roughly how many buy, and how many stay after the 5 days?
 
-**Next step:** Rich emails Mike and Jon a summary of the suggested changes.
+**Follow-up (3 Dec):** Rich emailed Mike and Jon the summary: Christmas offer sign-off request (to 24 Dec or last staffed day), fresh Starter Pack ads, standing out from Planet Fitness, budget, and questions for the front desk teams. **Waiting on:** Mike's sign-off (offer, end date, T&Cs) and Jon's amenities list per club.
+
+**Rich off Thu 10 and Fri 11 Dec, back Mon 14 Dec.** Urgent items go to the NVF marketing Slack channel, where Tom covers.
 
 ## Who has Cloudflare access
 
