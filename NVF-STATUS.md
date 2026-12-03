@@ -30,7 +30,8 @@ Last updated: 2026-12-03
 - **Keep prices and dates out of videos where possible.** Put them in the ad text and on the page instead, so an offer change doesn't mean new videos.
 - **One missing creative can stall a whole campaign.** Black Friday had no image ads to fall back on, so the pause lost days of the offer window.
 - **Budget:** target spend is **$3,000/month**. Budget was split between Black Friday and the Starter Pack, so the Black Friday pause meant **November underspent by about $500**. Starter Pack budget has been raised to get back near target, so expect a lift in Starter Pack leads.
-- **Cost per lead** is around **$14** across the board (late Nov 2026).
+- **Cost per lead is rising: about $12 → $14 (late Nov) → about $20 (early Dec 2026).** Likely creative fatigue: the same 1-2 Starter Pack videos are shown repeatedly across the radius around the clubs. Fresh, varied creative is the fix.
+- **Starter Pack sign-ups have gone up since the funnels launched.** It's easier than navigating the website or coming into the club: enter details, get a call. Next focus: getting trial members to **stay** after the 5 days.
 - **Video uploads:** files must be named exactly `bf-landing` / `bf-thanks` on the Black Friday upload page. Check uploads by file size and recording date: the old 1 Nov files are 42,699,193 and 33,037,974 bytes.
 - **Starter Pack needs more creative variety.** Only 1-2 club-agnostic videos so far. Plan: club-specific ads, a "test drive" angle (joining without trying is like buying a car without a test drive), club features, member testimonials, hooks from real DMs/comments, and "why NVF is better" angles, all ending with the $20 / 5 days / 3 clubs / free PT call to action.
 - **We're being compared on price (Dec 2026).** Many Facebook Messenger DMs compare the $20 Starter Pack with Planet Fitness and other gyms: "for $20 a month I get every Planet Fitness nationwide." A $20 headline invites a like-for-like price comparison, and people may read it as a monthly fee rather than a 5-day trial. Move the message away from price and towards **try before you buy**, the **amenities other gyms don't have**, the **free PT session** and the **3 local clubs**. Make it clear on the ads and funnel that it's a **5-day trial**, not a monthly price. Need from Jon: each club's standout amenities, and a standard reply for these DMs. Don't name competitors in ads.
@@ -47,9 +48,42 @@ Last updated: 2026-12-03
 - Jon is back this week; Rich has a call with him. Offer was due to end **14 Dec**: confirm whether it's extended given the late launch.
 - Nothing needed from Tom.
 
-### 3 Dec 2026: Rich & Jon call (planned)
+### 3 Dec 2026: Rich & Jon call (Teams failed, no recording; from Rich's memory)
 
-- Jon back from Bali. Agenda: offer change recap, funnel videos (still the old 1 Nov files as of 3 Dec), ad creatives, proposal to pivot Black Friday to a **Christmas offer running to 31 Dec**, budget update, club follow-up and feedback.
+**Club differences (Jon), details to confirm:**
+- Stockton is the biggest club in its area, with less competition nearby.
+- Of Modesto and Manteca, one is surrounded by competing gyms and the other much less so. **Which one: TBC.**
+- Amenities differ by club: one club has almost none, another has several. A pool, red light therapy and saunas are only at some clubs. Rich thinks Stockton may have the most. **Exact list per club: TBC from Jon.**
+- Members can use all 3 clubs, so amenities at any club are a selling point for everyone.
+
+**Trading:** clubs have been quiet, but Starter Packs are going OK and numbers are up since the funnels launched.
+
+**Starter Pack creative (requested from Jon / the team):**
+- "Why wait for the new year? Start today." / "Beat the New Year rush."
+- Test drive: "You wouldn't buy a car without a test drive. Why sign a yearly contract or pay monthly dues without trying the gym for 5 days?"
+- Gym confidence: people on social say they don't feel confident or comfortable going to a gym. (Hook ideas also in Rich's F5 bot reports.)
+- Club tours showing each club's features and amenities.
+- Positive member and community comments as static ads or within ads.
+- "What made you choose NVF / what do you like most?" member videos (as done before).
+- Transformations: PTs interview clients about their results.
+- **Transformation programme idea:** at a PT client's first session, record goals, weigh-in and photos from 4 angles (face cropped or blurred if they prefer), with check-ins every 2-4 weeks, kept private. When they reach their goal, offer e.g. a free month in exchange for using their story and photos. Positioning: "Not just a gym, a community of transformation. Our members get results." This makes price comparisons irrelevant.
+- **Caution:** Meta's ad rules restrict before-and-after images (especially for weight loss), so use before/after photos on organic social and the funnel page, and use stories and testimonials in paid ads. Get written consent from every member featured.
+
+**Christmas offer proposal (needs Mike's written sign-off):**
+- Rebrand the paused Black Friday funnel as a **Christmas offer**, running to **24 Dec** or the last staffed day before Christmas.
+- Jon re-records with a Santa hat: new landing video, new thank-you video, new Meta ads.
+- Mike to confirm the offer and T&Cs by email before anything goes live.
+
+**Budget:** November spend was just over **$2,500** against the **$3,000** target, because of the Black Friday pause. Starter Pack budget increased to compensate.
+
+**Standing out (ideas for Mike and Jon):**
+- PT-led content, special classes, member bonuses, perks outside the gym, member meetups, VIP events, a monthly members' hike followed by drinks.
+- Bring back amenity content.
+- **Hyrox:** Jon raised possibly working with Hyrox. Rich's view: it's a first-mover game, so do it before the competition does.
+
+**Questions for the clubs:** how are they getting on with leads, what do leads say on the phone, roughly how many buy, and how many stay after the 5 days?
+
+**Next step:** Rich emails Mike and Jon a summary of the suggested changes.
 
 ## Who has Cloudflare access
 
