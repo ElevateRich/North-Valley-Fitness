@@ -1,6 +1,6 @@
 # North Valley Fitness funnels: status and next steps
 
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 ## Where the real build is
 
@@ -24,6 +24,16 @@ Last updated: 2026-12-01
 - Funnel videos hidden and Meta campaign paused until Jon re-records the videos.
 - End date: 14 December 2026 (Mike told Jon; Jon confirmed to Rich on 3 Nov). Awaiting Mike's confirmation given the pause; not yet shown on the page.
 
+## Account learnings
+
+- **Get offers signed off by Mike in writing before building anything.** The Black Friday offer was agreed with Jon, launched, then changed by Mike, which meant a pause, hidden videos and a re-shoot.
+- **Keep prices and dates out of videos where possible.** Put them in the ad text and on the page instead, so an offer change doesn't mean new videos.
+- **One missing creative can stall a whole campaign.** Black Friday had no image ads to fall back on, so the pause lost days of the offer window.
+- **Budget:** target spend is **$3,000/month**. Budget was split between Black Friday and the Starter Pack, so the Black Friday pause meant **November underspent by about $500**. Starter Pack budget has been raised to get back near target, so expect a lift in Starter Pack leads.
+- **Cost per lead** is around **$14** across the board (late Nov 2026).
+- **Video uploads:** files must be named exactly `bf-landing` / `bf-thanks` on the Black Friday upload page. Check uploads by file size and recording date: the old 1 Nov files are 42,699,193 and 33,037,974 bytes.
+- **Frontline feedback matters:** keep asking the clubs whether they're reaching leads, what leads say, and how many buy, so the ads and funnel can be adjusted.
+
 ## Call log
 
 ### 1 Dec 2026: Rich & Tom internal call
@@ -34,6 +44,10 @@ Last updated: 2026-12-01
 - Only the Starter Pack is running. No word from Jon, Mike or the club managers.
 - Jon is back this week; Rich has a call with him. Offer was due to end **14 Dec**: confirm whether it's extended given the late launch.
 - Nothing needed from Tom.
+
+### 3 Dec 2026: Rich & Jon call (planned)
+
+- Jon back from Bali. Agenda: offer change recap, funnel videos (still the old 1 Nov files as of 3 Dec), ad creatives, proposal to pivot Black Friday to a **Christmas offer running to 31 Dec**, budget update, club follow-up and feedback.
 
 ## Who has Cloudflare access
 
