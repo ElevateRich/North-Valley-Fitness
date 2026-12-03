@@ -32,6 +32,7 @@ Last updated: 2026-12-03
 - **Budget:** target spend is **$3,000/month**. Budget was split between Black Friday and the Starter Pack, so the Black Friday pause meant **November underspent by about $500**. Starter Pack budget has been raised to get back near target, so expect a lift in Starter Pack leads.
 - **Cost per lead** is around **$14** across the board (late Nov 2026).
 - **Video uploads:** files must be named exactly `bf-landing` / `bf-thanks` on the Black Friday upload page. Check uploads by file size and recording date: the old 1 Nov files are 42,699,193 and 33,037,974 bytes.
+- **Starter Pack needs more creative variety.** Only 1-2 club-agnostic videos so far. Plan: club-specific ads, a "test drive" angle (joining without trying is like buying a car without a test drive), club features, member testimonials, hooks from real DMs/comments, and "why NVF is better" angles, all ending with the $20 / 5 days / 3 clubs / free PT call to action.
 - **Frontline feedback matters:** keep asking the clubs whether they're reaching leads, what leads say, and how many buy, so the ads and funnel can be adjusted.
 
 ## Call log
