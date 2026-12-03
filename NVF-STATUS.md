@@ -33,6 +33,7 @@ Last updated: 2026-12-03
 - **Cost per lead** is around **$14** across the board (late Nov 2026).
 - **Video uploads:** files must be named exactly `bf-landing` / `bf-thanks` on the Black Friday upload page. Check uploads by file size and recording date: the old 1 Nov files are 42,699,193 and 33,037,974 bytes.
 - **Starter Pack needs more creative variety.** Only 1-2 club-agnostic videos so far. Plan: club-specific ads, a "test drive" angle (joining without trying is like buying a car without a test drive), club features, member testimonials, hooks from real DMs/comments, and "why NVF is better" angles, all ending with the $20 / 5 days / 3 clubs / free PT call to action.
+- **We're being compared on price (Dec 2026).** Many Facebook Messenger DMs compare the $20 Starter Pack with Planet Fitness and other gyms: "for $20 a month I get every Planet Fitness nationwide." A $20 headline invites a like-for-like price comparison, and people may read it as a monthly fee rather than a 5-day trial. Move the message away from price and towards **try before you buy**, the **amenities other gyms don't have**, the **free PT session** and the **3 local clubs**. Make it clear on the ads and funnel that it's a **5-day trial**, not a monthly price. Need from Jon: each club's standout amenities, and a standard reply for these DMs. Don't name competitors in ads.
 - **Frontline feedback matters:** keep asking the clubs whether they're reaching leads, what leads say, and how many buy, so the ads and funnel can be adjusted.
 
 ## Call log
