@@ -1,6 +1,6 @@
 # North Valley Fitness funnels: status and next steps
 
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 
 ## Where the real build is
 
@@ -17,7 +17,16 @@ Last updated: 2026-12-03
 - **Jon** (spelled J-O-N, never "John"): NVF team member who records the funnel and ad videos.
 - **Mike**: NVF owner / decision maker on offers.
 
-## Black Friday offer (confirmed by Mike, Nov 2026)
+## Christmas offer (live 4 Dec 2026, replaces Black Friday)
+
+- **Approved by Mike by email, 3 Dec 2026:** "aligned on the updated holiday promo but it will be live until December 31."
+- Same deal: 12 months for the price of 10, paid in full (Basic $499 / Lifestyle $699), membership starts the day they buy.
+- Funnel switched to Christmas wording on 4 Dec, with "Offer ends December 31" and a live countdown (ends 31 Dec 23:59 California time). Still at `/nvf-bf/` so existing links work.
+- Lead emails and Zenoti notes now say **"Christmas membership"**.
+- Videos still hidden. Waiting on Jon's Christmas landing video, thank-you video and Meta ads, which he sends in Slack and Rich uploads.
+- Free PT session still shown on the page. Not explicitly confirmed by Mike.
+
+## Black Friday offer (confirmed by Mike, Nov 2026, superseded by the Christmas offer)
 
 - 12 months for the price of 10, paid in full: Basic $499, Lifestyle $699.
 - Membership starts the day they buy. No free time until January.
