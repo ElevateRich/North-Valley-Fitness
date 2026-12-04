@@ -24,7 +24,31 @@ Last updated: 2026-12-04
 - Funnel switched to Christmas wording on 4 Dec, with "Offer ends December 31" and a live countdown (ends 31 Dec 23:59 California time). Still at `/nvf-bf/` so existing links work.
 - Lead emails and Zenoti notes now say **"Christmas membership"**.
 - Videos still hidden. Waiting on Jon's Christmas landing video, thank-you video and Meta ads, which he sends in Slack and Rich uploads.
-- Free PT session still shown on the page. Not explicitly confirmed by Mike.
+- Free PT session: **assumed OK** (Rich, 4 Dec). Mike hasn't objected and it was already part of the offer.
+- **Christmas styling (live 4 Dec):** sticky red promo bar ("Lock in your 2027 gym membership: 12 months for the price of 10. Our Christmas gift to you. Merry Christmas!") with Santa and a countdown; Santa's sleigh, snow and trees on the first section; tinsel between sections, on both the landing and thank-you pages. Set by `season` in `nvf-bf.ts`. Remove it after Christmas.
+- Page wording: "Christmas special" and "Lock in your 2027 membership" (not "Christmas membership"). Lead emails still say "Christmas membership" (`offer.leadName`).
+- Start date is spelled out everywhere: **the 12 months start the day they pay** (buy tomorrow, starts tomorrow).
+- **To check with Jon:** the club cards on both funnels list Pool, Recovery room, Turf and Group classes at **all three** clubs (from Tom's setup), but Jon says amenities differ by club. Correct `nvf.ts` once he sends the list.
+
+### Christmas Meta ad copy (approved by Rich, use when Jon's ads arrive)
+
+**Primary text**
+> 🎄 CHRISTMAS at North Valley Fitness 🎄
+> Get 12 months for the price of 10. That's 2 months FREE.
+> ✅ Basic $499 or Lifestyle $699, paid in full
+> ✅ All 3 clubs: Manteca, Modesto & Stockton
+> ✅ Start training the day you join
+> ⏰ Ends December 31
+> Claim yours in 60 seconds. Nothing to pay online, we'll call you. 👇
+
+**Headlines:** 12 Months for the Price of 10 · Christmas Offer: 2 Months Free · A Full Year From $499 · Ends Dec 31: Claim Yours
+
+**Description:** Basic $499 · Lifestyle $699 · Ends Dec 31
+
+### Filming formats
+- **Meta ads:** filmed **upright** (vertical) on a phone.
+- **Funnel page videos (landing and thank-you):** filmed **landscape** (sideways).
+- Jon sends files in Slack and Rich uploads them (names `bf-landing` / `bf-thanks`).
 
 ## Black Friday offer (confirmed by Mike, Nov 2026, superseded by the Christmas offer)
 
