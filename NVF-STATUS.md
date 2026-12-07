@@ -128,6 +128,11 @@ Last updated: 2026-12-04
 - Jon sent scripts: 5 Christmas ads, 3 Starter Pack ads, landing and thank-you videos. Rich sent back the agreed edits: add the Dec 31 end date and "starts the day you join", "Christmas special" not "Christmas membership", "all three clubs", and the funnel scripts approved as written.
 - **Watch out:** Jon's Starter Pack scripts said **"VIP Starter Pass, $25, credited to the joining fee"**. Rich believes it's still **$20**; Jon asked to fix the scripts, or get Mike's written confirmation if $25 is real (in which case the funnel needs updating). Check the videos say $20 before they run.
 
+### 7 Dec 2026: Christmas ads updated
+
+- Rich has changed the Meta campaign from Black Friday to **Christmas**: new primary text and headlines matching Mike's offer (12 for 10, starts the day they pay, ends Dec 31). Ads point at https://join.northvalleyfitness.com/nvf-bf/ (URL unchanged).
+- **Only thing left:** Jon's Christmas funnel videos. When they arrive, upload as `bf-landing` / `bf-thanks`, then remove `hidden: true` in `nvf-bf.ts`.
+
 ## Who has Cloudflare access
 
 - Tom (on holiday).
