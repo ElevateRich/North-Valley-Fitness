@@ -125,6 +125,8 @@ Last updated: 2026-12-04
 - Christmas funnel videos: **still the old 1 Nov files** (42,699,193 / 33,037,974 bytes). Nothing new uploaded, so videos stay hidden.
 - Waiting on Rich: whether Jon has sent the Christmas ad videos, funnel videos, new Starter Pack ads and amenities list in Slack.
 - Rich off Thu 10 and Fri 11 Dec; anything needed by Wed 9th.
+- Jon sent scripts: 5 Christmas ads, 3 Starter Pack ads, landing and thank-you videos. Rich sent back the agreed edits: add the Dec 31 end date and "starts the day you join", "Christmas special" not "Christmas membership", "all three clubs", and the funnel scripts approved as written.
+- **Watch out:** Jon's Starter Pack scripts said **"VIP Starter Pass, $25, credited to the joining fee"**. Rich believes it's still **$20**; Jon asked to fix the scripts, or get Mike's written confirmation if $25 is real (in which case the funnel needs updating). Check the videos say $20 before they run.
 
 ## Who has Cloudflare access
 
