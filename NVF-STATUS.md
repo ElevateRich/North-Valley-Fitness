@@ -120,6 +120,12 @@ Last updated: 2026-12-04
 
 **Rich off Thu 10 and Fri 11 Dec, back Mon 14 Dec.** Urgent items go to the NVF marketing Slack channel, where Tom covers.
 
+### 7 Dec 2026: Monday check-in
+
+- Christmas funnel videos: **still the old 1 Nov files** (42,699,193 / 33,037,974 bytes). Nothing new uploaded, so videos stay hidden.
+- Waiting on Rich: whether Jon has sent the Christmas ad videos, funnel videos, new Starter Pack ads and amenities list in Slack.
+- Rich off Thu 10 and Fri 11 Dec; anything needed by Wed 9th.
+
 ## Who has Cloudflare access
 
 - Tom (on holiday).
