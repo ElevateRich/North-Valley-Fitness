@@ -133,6 +133,21 @@ Last updated: 2026-12-04
 - Rich has changed the Meta campaign from Black Friday to **Christmas**: new primary text and headlines matching Mike's offer (12 for 10, starts the day they pay, ends Dec 31). Ads point at https://join.northvalleyfitness.com/nvf-bf/ (URL unchanged).
 - **Only thing left:** Jon's Christmas funnel videos. When they arrive, upload as `bf-landing` / `bf-thanks`, then remove `hidden: true` in `nvf-bf.ts`.
 
+### 8 Dec 2026: Rich & Tom internal call
+
+- Rich emailed Jon on 7 Dec. Still waiting on the Christmas funnel videos.
+- The Meta Christmas campaigns are **built and in drafts**, so NVF is basically ready to go.
+- If Jon sends the videos on Thu 10 or Fri 11 Dec (Rich off), add them to the funnel straight away.
+- At launch, **move budget from the Starter Pack to the Christmas campaigns**, then launch.
+
+**Actions**
+- **Jon:** send the Christmas funnel videos (landscape: landing + thank-you).
+- **On receipt (owner TBC; presumably Tom while Rich is away):**
+  1. Upload at nvf-bf.elevate-pages.com/upload as `bf-landing` (landing) and `bf-thanks` (thank-you).
+  2. Switch the videos on: remove `hidden: true` from both videos in `src/clients/nvf-bf.ts` (Tommy0550/nvf) and push to `main`. A Claude session can do this step.
+  3. Check https://join.northvalleyfitness.com/nvf-bf/ and /nvf-bf/thanks/ show the new videos.
+  4. Move Starter Pack budget to the Christmas campaigns, then launch them from drafts.
+
 ## Who has Cloudflare access
 
 - Tom (on holiday).
