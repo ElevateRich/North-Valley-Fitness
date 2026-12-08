@@ -57,6 +57,19 @@ Last updated: 2026-12-04
 - Funnel videos hidden and Meta campaign paused until Jon re-records the videos.
 - End date: 14 December 2026 (Mike told Jon; Jon confirmed to Rich on 3 Nov). Awaiting Mike's confirmation given the pause; not yet shown on the page.
 
+## Club amenities (from Jon, 8 Dec 2026)
+
+**Amenities and classes vary by club AND by membership level. Confirm tier access before claiming any amenity in ads or on the funnel.**
+
+| Club | Amenities and classes |
+|---|---|
+| **Stockton** | Indoor pool, indoor turf, bootcamp, spin, yoga, hot yoga, hot stretch, personal training, saunas, Jacuzzi, massage chairs |
+| **Modesto** | Recovery center, compression boots, massage chairs, cold plunges, red light therapy, saunas, posing room, boxing, Zumba, bootcamp |
+| **Manteca** | Bootcamp, stretch classes |
+
+- The funnel club cards (`src/clients/nvf.ts`) still list Pool, Recovery room, Turf and Group classes at all 3 clubs, which is **wrong for Manteca and Modesto**. Fix once tier access is confirmed.
+- Still to confirm: which amenities and clubs Basic vs Lifestyle includes (e.g. does Basic include all 3 clubs?).
+
 ## Account learnings
 
 - **Get offers signed off by Mike in writing before building anything.** The Black Friday offer was agreed with Jon, launched, then changed by Mike, which meant a pause, hidden videos and a re-shoot.
