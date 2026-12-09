@@ -67,8 +67,16 @@ Last updated: 2026-12-04
 | **Modesto** | Recovery center, compression boots, massage chairs, cold plunges, red light therapy, saunas, posing room, boxing, Zumba, bootcamp |
 | **Manteca** | Bootcamp, stretch classes |
 
-- The funnel club cards (`src/clients/nvf.ts`) still list Pool, Recovery room, Turf and Group classes at all 3 clubs, which is **wrong for Manteca and Modesto**. Fix once tier access is confirmed.
-- Still to confirm: which amenities and clubs Basic vs Lifestyle includes (e.g. does Basic include all 3 clubs?).
+- Club cards fixed 9 Dec. Tier access confirmed by Mike (see Membership levels below).
+
+## Membership levels and Starter Pack terms (Mike, 9 Dec 2026)
+
+- **Starter Pack:** $20 + $5 card fee. The **$20 is applied to membership** if they join. Includes 5 days at **all 3 clubs**, classes, a **30-minute session with a trainer** and **1 recovery session at Modesto**. Name stays "Starter Pack" (not "VIP Starter Pass", not $25).
+- **Basic ($499 Christmas):** **home club only.**
+- **Lifestyle ($699 Christmas):** all 3 clubs, pool, dry sauna, classes, and access to a coach for nutrition and programming.
+- **Not included in either:** cold plunge, red light therapy, infrared saunas.
+- Both funnels updated and live 9 Dec (club cards now show real per-club amenities; Basic vs Lifestyle FAQ added).
+- **Never say "all three clubs" for Basic** in ads, scripts or funnels.
 
 ## Account learnings
 
