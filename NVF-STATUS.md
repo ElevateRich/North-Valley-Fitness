@@ -175,6 +175,14 @@ Last updated: 2026-12-04
 - Starter Pack **cost per result ~$28** (was ~$12, then ~$20). Likely causes: creative fatigue, plus a growing number of Meta comments and Messenger chats comparing our $20 trial with Planet Fitness's $20 monthly membership.
 - Actions: reply to comments ("5-day trial, not a monthly fee; your $20 goes towards membership"), add a "this isn't a $20/month membership" primary text, and make Jon's new Starter Pack videos urgent too. Rich to share comments/DMs (Meta Business Suite → Inbox) for theme analysis.
 
+### 9 Dec 2026: ad comments flagged to NVF
+
+- Rich emailed Mike and Jon (cc Tom) and posted in the NVF Slack, with screenshots of the Starter Pack ad comments: unanswered questions (location, monthly cost, child care, basketball), price comparisons (Planet Fitness, Crunch), complaints (Manteca cleanliness and equipment, rags not paper towels, management, trainer changes), and abusive/offensive comments (incl. one about Hispanic members).
+- Positioned as found while investigating CPL ~$12 → ~$28. **Comment and DM management sits with NVF's team, not Elevate.** We suggested reply scripts, hiding rules, a daily check, and content (club walkthroughs, meet the trainers, member stories, cleaning).
+- Raised Manteca cleanliness with Mike as an operations issue.
+- Recovery session at Modesto **is** part of the 5-day Starter Pack (Mike, 9 Dec).
+- Waiting on: NVF replies, Jon's Christmas and Starter Pack videos.
+
 ## Who has Cloudflare access
 
 - Tom (on holiday).
