@@ -169,6 +169,12 @@ Last updated: 2026-12-04
   3. Check https://join.northvalleyfitness.com/nvf-bf/ and /nvf-bf/thanks/ show the new videos.
   4. Move Starter Pack budget to the Christmas campaigns, then launch them from drafts.
 
+### 9 Dec 2026: performance flag
+
+- Only the **Starter Pack** campaign is running; the Christmas campaign is still off (waiting on Jon's videos).
+- Starter Pack **cost per result ~$28** (was ~$12, then ~$20). Likely causes: creative fatigue, plus a growing number of Meta comments and Messenger chats comparing our $20 trial with Planet Fitness's $20 monthly membership.
+- Actions: reply to comments ("5-day trial, not a monthly fee; your $20 goes towards membership"), add a "this isn't a $20/month membership" primary text, and make Jon's new Starter Pack videos urgent too. Rich to share comments/DMs (Meta Business Suite → Inbox) for theme analysis.
+
 ## Who has Cloudflare access
 
 - Tom (on holiday).
