@@ -183,6 +183,10 @@ Last updated: 2026-12-04
 - Recovery session at Modesto **is** part of the 5-day Starter Pack (Mike, 9 Dec).
 - Waiting on: NVF replies, Jon's Christmas and Starter Pack videos.
 
+### 11 Dec 2026: ad structure plan
+
+- If Meta cost per lead is still trending towards **~$30** on Mon 14 Dec, Rich will restructure **both** the Christmas and Starter Pack campaigns: **one video per ad** (individual ads in each ad set) instead of multi-media ads with several videos in one ad. That shows which video actually performs. Reminder set for Mon 14 Dec, 10am UK.
+
 ## Who has Cloudflare access
 
 - Tom (on holiday).
