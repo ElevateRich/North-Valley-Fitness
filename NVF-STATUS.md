@@ -2,6 +2,12 @@
 
 Last updated: 2026-12-04
 
+## How Rich tracks actions
+
+- A daily Slack sweep runs every weekday at 08:12 UK from Rich's Gibbon session. It reads all client channels and Outlook meetings, suggests replies, and keeps the to-do lists.
+- **NVF actions live in `Gibbon-EU-UK/context/all-clients-todo.md`** (branch `claude/festive-fermi-umdmnk`). When an action is given or confirmed done in an NVF chat, remind Rich to add or tick it there.
+- **Never post in Slack on Rich's behalf.** Draft messages only.
+
 ## Where the real build is
 
 - Code: `Tommy0550/nvf` (this repo is an early mock-up and is no longer used).
