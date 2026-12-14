@@ -197,7 +197,11 @@ Last updated: 2026-12-04
 
 - Christmas funnel videos: **still the old 1 Nov files**, nothing new uploaded. No new Starter Pack videos either.
 - Meta cost per lead still rising on **both** campaigns (per Rich). Orbit Deck's NVF board is the monthly Zenoti import only, with no Meta CPL.
-- Rich chasing Jon (Slack) and Mike (email) for a video ETA. Next: split ad sets into single-video ads.
+- **Correction (Rich, 14 Dec):** the **Christmas Meta ads are filmed and live**, launched by Ricky on Fri 11 Dec and driving traffic to the Christmas funnel. The **Starter Pack Meta ads are live** too.
+- **Still needed from Jon: the FUNNEL videos for BOTH funnels** (landing + thank-you, landscape):
+  - Christmas: upload as `bf-landing` / `bf-thanks` at nvf-bf.elevate-pages.com/upload, then remove `hidden: true` in `nvf-bf.ts`.
+  - Starter Pack: new versions reflecting the updated offer ($20 + $5 card fee, $20 towards membership, 30-min PT, recovery session at Modesto). Upload at nvf.elevate-pages.com/upload, then point `video.landing.src` / `video.thanks.src` in `nvf.ts` at the new files.
+- Rich chasing Jon (Slack, and email cc Mike) for an ETA. Next: split ad sets into single-video ads.
 
 ## Who has Cloudflare access
 
