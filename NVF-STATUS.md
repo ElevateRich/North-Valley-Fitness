@@ -193,6 +193,12 @@ Last updated: 2026-12-04
 
 - If Meta cost per lead is still trending towards **~$30** on Mon 14 Dec, Rich will restructure **both** the Christmas and Starter Pack campaigns: **one video per ad** (individual ads in each ad set) instead of multi-media ads with several videos in one ad. That shows which video actually performs. Reminder set for Mon 14 Dec, 10am UK.
 
+### 14 Dec 2026: Monday check
+
+- Christmas funnel videos: **still the old 1 Nov files**, nothing new uploaded. No new Starter Pack videos either.
+- Meta cost per lead still rising on **both** campaigns (per Rich). Orbit Deck's NVF board is the monthly Zenoti import only, with no Meta CPL.
+- Rich chasing Jon (Slack) and Mike (email) for a video ETA. Next: split ad sets into single-video ads.
+
 ## Who has Cloudflare access
 
 - Tom (on holiday).
