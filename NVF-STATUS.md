@@ -202,6 +202,8 @@ Last updated: 2026-12-04
   - Christmas: upload as `bf-landing` / `bf-thanks` at nvf-bf.elevate-pages.com/upload, then remove `hidden: true` in `nvf-bf.ts`.
   - Starter Pack: new versions reflecting the updated offer ($20 + $5 card fee, $20 towards membership, 30-min PT, recovery session at Modesto). Upload at nvf.elevate-pages.com/upload, then point `video.landing.src` / `video.thanks.src` in `nvf.ts` at the new files.
 - Rich chasing Jon (Slack, and email cc Mike) for an ETA. Next: split ad sets into single-video ads.
+- **Update (14 Dec):** the Starter Pack funnel **already has videos** (Tom's original Oct videos, landing + thank-you). So **only the Christmas funnel videos are outstanding**. Starter Pack funnel videos only need re-recording if they say something now out of date.
+- Removed the caption line under all funnel videos (e.g. "Jon on what happens next"), live 14 Dec.
 
 ## Who has Cloudflare access
 
