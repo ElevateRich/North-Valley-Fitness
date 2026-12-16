@@ -205,6 +205,14 @@ Last updated: 2026-12-04
 - **Update (14 Dec):** the Starter Pack funnel **already has videos** (Tom's original Oct videos, landing + thank-you). So **only the Christmas funnel videos are outstanding**. Starter Pack funnel videos only need re-recording if they say something now out of date.
 - Removed the caption line under all funnel videos (e.g. "Jon on what happens next"), live 14 Dec.
 
+### 16 Dec 2026: Christmas funnel videos live
+
+- Jon's Christmas videos received (recorded 15 Dec): landing 53s, thank-you 49s, landscape 1280x720.
+- They were HEVC (won't play in Chrome or on many Android phones), so they were converted to H.264 MP4 and uploaded via the upload API to `nvf-bf/library/` as `bf-landing.mp4` / `bf-thanks.mp4`.
+- `hidden: true` removed in `nvf-bf.ts`; live and checked playing on both Christmas pages, 16 Dec.
+- **All funnel videos are now in place** (Christmas + Starter Pack).
+- Tip for next time: iPhone videos are often HEVC. Convert to H.264 MP4 before uploading.
+
 ## Who has Cloudflare access
 
 - Tom (on holiday).
