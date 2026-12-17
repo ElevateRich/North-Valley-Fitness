@@ -248,3 +248,19 @@ Done (Nov 2026): both funnels are live on join.northvalleyfitness.com.
 - Meta ad creatives from NVF.
 - NVF to confirm every lead in the leak spreadsheet has been called.
 - Where the team finds leads in Zenoti: guest check-in, searched by the lead's email (found on the Jon call). Opportunities search is the backup.
+
+## 17 Dec 2026: check-in deck and to-do updates
+
+- **Deck for tonight's call (Jon, maybe Mike):** 10 slides, PDF copy in `NVF-Jon-call-check-in-2026-12-17.pdf`. Numbers from the weekly Zenoti manual-input board (cleanest board; December sales not entered yet).
+- **Done / resolved:**
+  - Christmas funnel videos live (16 Dec); Jon knows.
+  - Christmas Meta ads launched by Ricky (11 Dec).
+  - Christmas ad sets split: each now has 3 single-video ads (Rich added Jon's 2 new ones, 17 Dec).
+  - "Free until January" earlier sign-ups: Mike won't honour it. Closed.
+  - Ad comments: Jon is replying to and hiding them.
+- **Still open:**
+  - Split the Starter Pack campaign into single-video ads (Rich).
+  - Club feedback on leads (contact rate, what leads say, sales, stay-on).
+  - Manteca cleanliness/equipment: no email reply expected from Mike, raised on tonight's agenda instead.
+  - Add December sales to the weekly board.
+  - January offer plan; 31 Dec switch-off of Christmas ads and styling.
