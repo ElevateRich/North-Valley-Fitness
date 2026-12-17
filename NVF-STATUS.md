@@ -303,3 +303,5 @@ Done (Nov 2026): both funnels are live on join.northvalleyfitness.com.
 - Insurance memberships (Silver Sneakers, Wellhub) are a big part of the base: an over-50s angle.
 - Events: Reps & Resolutions New Year kick-off at Manteca and Stockton, early January (date to confirm). Vendors (~10), raffle, PTs. Ideas: pull-up or dead-hang contest (with waiver, prize such as a free month), PTs offering mini plans.
 - Positioning: "not just a gym, a health club". Stack the amenities so $20 isn't compared like-for-like with Planet Fitness.
+- 17 Dec (later): recap email sent to Mike and Jon. Slack version for the NVF marketing channel drafted.
+- **Rich's plan for Fri 18 Dec:** 10:00 results check (cost per lead and leads since videos went live); Zenoti full-year pull and analysis; split the Starter Pack ad set into single-video ads; add Jon's new ads / Crunch ad if they've arrived; draft over-50s ad angles.
