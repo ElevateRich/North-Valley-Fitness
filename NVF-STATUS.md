@@ -264,3 +264,42 @@ Done (Nov 2026): both funnels are live on join.northvalleyfitness.com.
   - Manteca cleanliness/equipment: no email reply expected from Mike, raised on tonight's agenda instead.
   - Add December sales to the weekly board.
   - January offer plan; 31 Dec switch-off of Christmas ads and styling.
+
+## 17 Dec 2026: call with Mike (first ~13 min) and Jon
+
+### Jon's actions (top priority)
+1. Film and send the new Starter Pack ads (scripts written; filming 17–18 Dec), incl. the "nervous about the gym / don't want to train in front of people" angle.
+2. Film a "Has your gym just closed?" ad (Crunch Stockton has closed). Rich runs it as an awareness ad (~$5/day for 7 days) to the Starter Pack funnel.
+3. Send Rich the Reps & Resolutions event details: which clubs (Manteca + Stockton), dates, times, what's on.
+4. Ask the managers if Zenoti can email a payment link (for leads who don't pick up). Jon has messaged them.
+5. Get lead feedback from the managers: common questions/objections, complaints, are more or fewer people buying.
+6. New Year offer: get Mike's decision before 31 Dec (idea: membership + PT bundle for accountability).
+7. Keep replying to and hiding ad comments daily (now using Meta, not just the phone).
+8. Creative ideas to film when possible: club tour ("better than you remember": towels, amenities, recovery session); Modesto posing room (humour + privacy angle); "no paper towels again?" comedy sketch; over-50s / insurance members (Silver Sneakers, Wellhub) with a short PT session.
+9. Future funnel videos: list the amenities on screen ("offer stack"), not just "check out our amenities".
+
+### Rich's actions
+- 18 Dec: pull Zenoti data (CSV) for the full year: Starter Packs per month and Starter Pack → membership conversion, by club; compare with Mike's figures and seasonality.
+- Launch the Crunch-closure awareness ad when Jon's video arrives (~$5/day, 7 days).
+- Add Jon's new Starter Pack ads as single-video ads when they arrive.
+- Plan ad angles and an over-50s ad set (possibly an awareness "pop into a club" version).
+- Consider a small always-on awareness budget test.
+- Starter Pack "shy" funnel: clone the Starter Pack funnel with nervous-beginner messaging, once avatar and messaging are agreed (Claude can build it).
+- 31 Dec: stop the Christmas ads and move 100% of that budget to the Starter Pack, unless a New Year offer replaces it. Remove the Christmas styling.
+- Send the recap email (Mike, Jon) and the Slack action points to Jon.
+- Calls: Wed 30 Dec (same time), then back to bi-weekly from Wed 14 Jan.
+
+### Mike's points
+- Feels Starter Pack volume is ~25% lower since the funnels (mid-year clubs had 70–80 a month each).
+- Starter Pack → membership conversion has dropped: Stockton was 52–53%, now 30–40%; other clubs were 30–40%, now lower.
+- His seasonality: January huge; February strong (short month); March–June strong; July–September weak; October–January building. So December shouldn't be quiet.
+- Thinks both paper towels and microfibre towels are already on the floor (cleanliness complaints may be old).
+- Wants the 30 Dec call and the recap; may pull Zenoti numbers himself.
+
+### Learnings and context
+- Performance: Starter Pack cost per lead now ~$32–36 (was ~$12). Christmas: only 3 leads in December, ~$95 each (Black Friday first week was ~$16).
+- Leads often don't answer: the clubs call during working hours. Voicemails and Zenoti texts help only so much.
+- Competition: Crunch Stockton has closed (members calling about rates). In-Shape has indoor/outdoor pools, courts, bring-a-friend, cheaper trials and enrolment. NVF prices are going up about $5.
+- Insurance memberships (Silver Sneakers, Wellhub) are a big part of the base: an over-50s angle.
+- Events: Reps & Resolutions New Year kick-off at Manteca and Stockton, early January (date to confirm). Vendors (~10), raffle, PTs. Ideas: pull-up or dead-hang contest (with waiver, prize such as a free month), PTs offering mini plans.
+- Positioning: "not just a gym, a health club". Stack the amenities so $20 isn't compared like-for-like with Planet Fitness.
