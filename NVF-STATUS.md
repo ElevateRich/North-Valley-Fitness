@@ -359,3 +359,16 @@ Source: Sales-Accrual export (all 3 clubs) and Memberships export, pulled by Ric
 - **Amenities section LIVE** on both funnel landing pages (18 Dec, "More than a gym. Here's what's waiting."). Careful wording: badges only on what's confirmed (Starter Pack: classes, free PT, 1 Modesto recovery session; Christmas: Lifestyle = pool, classes). Waiting on Mike and Jon to confirm Starter Pass amenity access before going live.
 - Still open: split Starter Pack ad set into single-video ads; Orbit Christmas leads board.
 - Amenities email and Slack (with preview images) sent to Mike and Jon. Waiting on their answers to adjust the badges. $25 Starter Pass price: follow up before or on the 30 Dec call.
+
+## 18 Dec 2026 (evening): Jon's update in Slack
+- **Starter Pack ($20):** 5 consecutive days of unlimited access to all 3 clubs, **including all available amenities**, plus a free PT session; the $20 goes towards enrolment if they join. (Mike, 9 Dec: plus a $5 card fee and 1 recovery session at Modesto. Both kept.)
+- **Basic:** home club, gym equipment and **select group classes** (they vary by club).
+- **Lifestyle:** all 3 clubs plus standard amenities: **pool, saunas, Jacuzzi, massage chairs**, and classes where available. (Mike: plus a nutrition and programming coach.)
+- **Lifestyle Plus (new to us):** Modesto only. Recovery lounge with red light sauna, cold plunge and compression boots. **Not part of the Christmas offer.**
+- **Funnels updated and live:** Starter Pack amenity cards are all marked "Included" (recovery stays at "1 session included"). Christmas cards: Lifestyle badges on the pool, saunas and Jacuzzi, and massage chairs; classes are "Lifestyle · select for Basic"; the recovery centre is tagged "Lifestyle Plus"; the FAQ and small print are rewritten to match.
+- **Reps & Resolutions:** **Sun 4 Jan 2027, 4–6:30 PM.** Local vendors and a raffle for members. Which club(s), and is it open to non-members? Ask Jon.
+- **Crunch walk-ins:** Jon is briefing the front desks to log them.
+- **New Starter Pack creatives:** a couple of videos due by end of 18 Dec, with more variations to follow.
+- **Payment links:** Jon is checking with the managers; unsure Zenoti allows it.
+- **Lead feedback:** the biggest problem is getting leads to answer the phone.
+- **New Year offer:** no confirmation yet (Mike). Jon defers Zenoti and conversion data to Mike.
