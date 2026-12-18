@@ -366,7 +366,7 @@ Source: Sales-Accrual export (all 3 clubs) and Memberships export, pulled by Ric
 - **Lifestyle:** all 3 clubs plus standard amenities: **pool, saunas, Jacuzzi, massage chairs**, and classes where available. (Mike: plus a nutrition and programming coach.)
 - **Lifestyle Plus (new to us):** Modesto only. Recovery lounge with red light sauna, cold plunge and compression boots. **Not part of the Christmas offer.**
 - **Funnels updated and live:** Starter Pack amenity cards are all marked "Included" (recovery stays at "1 session included"). Christmas cards: Lifestyle badges on the pool, saunas and Jacuzzi, and massage chairs; classes are "Lifestyle · select for Basic"; the recovery centre is tagged "Lifestyle Plus"; the FAQ and small print are rewritten to match.
-- **Reps & Resolutions:** **Sun 4 Jan 2027, 4–6:30 PM.** Local vendors and a raffle for members. Which club(s), and is it open to non-members? Ask Jon.
+- **Reps & Resolutions:** **Mon 4 Jan 2027, 4–6:30 PM.** Local vendors and a raffle for members. Which club(s), and is it open to non-members? Ask Jon.
 - **Crunch walk-ins:** Jon is briefing the front desks to log them.
 - **New Starter Pack creatives:** a couple of videos due by end of 18 Dec, with more variations to follow.
 - **Payment links:** Jon is checking with the managers; unsure Zenoti allows it.
