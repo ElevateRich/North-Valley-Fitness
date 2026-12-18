@@ -343,3 +343,12 @@ Done (Nov 2026): both funnels are live on join.northvalleyfitness.com.
 - Orbit Deck "NVF - Black Friday Leads" board has had no data since the Christmas switch. Needs relinking to the Christmas campaign.
 - Starter Pack CPL from Orbit: 8–15 Dec ~$46 (14 leads/$643); 16–17 Dec ~$18 (7 leads/$123). Too early to call. Modesto 2 leads in 10 days.
 - Over-50s hooks drafted for Jon (Meta rule: no copy implying age, health or insecurity; the targeting does that).
+
+## 18 Dec 2026: Zenoti full-year analysis (1 Jan – 17 Dec 2026)
+Source: Sales-Accrual export (all 3 clubs) and Memberships export, pulled by Rich 18 Dec. Conversion = Starter Pass buyer buying a paid membership (core, premium or PIF; not insurance) within 30 days, matched by member name (approximate).
+- **Starter Pass volume:** ~36.5/week Jan–9 Nov vs ~39/week since the funnels (10 Nov–17 Dec), about +7%. Monthly totals: Aug 226 (peak, ConvertBox launch); Sep 161, Oct 161, Nov 163; Dec on pace for ~160. Mike's "down ~25%" matches the drop from the **August peak**, which happened **before** the funnels. The volume has been flat since September.
+- Per club, ~70–80 a month only happened in August (Manteca 77, Modesto 65, Stockton 83); most months were 50–65. **Manteca has dropped in December** (15 in 17 days).
+- Weekly since the funnels: 32, 45, 50, 28, 27, then 40 in the 5 days to 17 Dec (recovering).
+- **Conversion to membership (30 days):** ~25–28% all year (Stockton ~30–35% in the first half; never near 52% in this data). Funnel's first week (10–17 Nov): **35%**, higher than before. Later cohorts don't have a full 30 days yet. Mike's 52–53% is probably a different definition: ask him.
+- **New paid memberships:** Jan 449, Jun 470 (peak); then Jul 393, Aug 417, Sep 385, **Oct 332, Nov 318 (lowest)**; Dec on pace for ~400. The autumn dip started in October, before the funnels. In 2026, July–September wasn't the weakest stretch.
+- **Day Pass is a separate $20 item** (2,264 sales, "Trial Guest Passes") alongside "Starter Pass" (1,844). Rich was told Day Pass = Starter Pass; confirm with Mike.
