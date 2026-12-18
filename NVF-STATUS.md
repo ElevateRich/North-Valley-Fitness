@@ -352,3 +352,9 @@ Source: Sales-Accrual export (all 3 clubs) and Memberships export, pulled by Ric
 - **Conversion to membership (30 days):** ~25–28% all year (Stockton ~30–35% in the first half; never near 52% in this data). Funnel's first week (10–17 Nov): **35%**, higher than before. Later cohorts don't have a full 30 days yet. Mike's 52–53% is probably a different definition: ask him.
 - **New paid memberships:** Jan 449, Jun 470 (peak); then Jul 393, Aug 417, Sep 385, **Oct 332, Nov 318 (lowest)**; Dec on pace for ~400. The autumn dip started in October, before the funnels. In 2026, July–September wasn't the weakest stretch.
 - **Day Pass is a separate $20 item** (2,264 sales, "Trial Guest Passes") alongside "Starter Pass" (1,844). Rich was told Day Pass = Starter Pass; confirm with Mike.
+
+## 18 Dec 2026 (afternoon)
+- **"Has your gym closed?" ad set LIVE** (Crunch Stockton closure): Jon's 2 videos, 11 km radius around the Stockton club, $10/day, ends 18 Jan 2027, sends traffic to the Starter Pack funnel. A test; December may come in slightly over the $3,000 budget. Judge it on Starter Pack leads and sales from the Stockton area, plus front-desk "my gym closed" walk-ins. The ad doesn't name Crunch. If the Starter Pass goes to $25 on 1 Jan, update the copy.
+- Sent: Mike data email and Slack; Jon follow-up and over-50s Slack.
+- **Amenities section drafted** for both funnel landing pages (local branch `amenities-draft` in Tommy0550/nvf, NOT live). Careful wording: badges only on what's confirmed (Starter Pack: classes, free PT, 1 Modesto recovery session; Christmas: Lifestyle = pool, classes). Waiting on Mike and Jon to confirm Starter Pass amenity access before going live.
+- Still open: split Starter Pack ad set into single-video ads; Orbit Christmas leads board.
