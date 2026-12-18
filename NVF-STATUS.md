@@ -334,3 +334,12 @@ Done (Nov 2026): both funnels are live on join.northvalleyfitness.com.
 - Reps & Resolutions events (Manteca, Stockton, date TBC): ads only if they drive people into the clubs.
 - Build the "Starter Pack shy" funnel once the messaging is agreed. Test the over-50s ad set and a small awareness budget.
 - Wed 14 Jan: bi-weekly call. Review cost per lead and Starter Pack sales vs December.
+
+## 18 Dec 2026 updates
+- Jon has made 2 "Has your gym just closed?" (Crunch) videos. Rich is adding them as an awareness ad, live by end of day 18 Dec. Copy: Crunch primary text + headlines (in chat 18 Dec).
+- Still needed from Jon: new Starter Pack ads for creative variety; Reps & Resolutions details; payment-link answer.
+- Confirmed: the $20 "Day Pass" in Sales-Accrual IS the Starter Pass. Price expected to rise to $25 in the New Year: confirm date and whether the $5 card fee stays, then update the funnel and ads.
+- Zenoti exports: Rich has no download option. Pressed "Email" on Sales-Accrual and Memberships ("RF Starter Pass" view); asked Zenoti support. Mike responds to email rather than Slack.
+- Orbit Deck "NVF - Black Friday Leads" board has had no data since the Christmas switch. Needs relinking to the Christmas campaign.
+- Starter Pack CPL from Orbit: 8–15 Dec ~$46 (14 leads/$643); 16–17 Dec ~$18 (7 leads/$123). Too early to call. Modesto 2 leads in 10 days.
+- Over-50s hooks drafted for Jon (Meta rule: no copy implying age, health or insecurity; the targeting does that).
