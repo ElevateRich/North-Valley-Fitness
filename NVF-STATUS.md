@@ -305,3 +305,32 @@ Done (Nov 2026): both funnels are live on join.northvalleyfitness.com.
 - Positioning: "not just a gym, a health club". Stack the amenities so $20 isn't compared like-for-like with Planet Fitness.
 - 17 Dec (later): recap email sent to Mike and Jon. Slack version for the NVF marketing channel drafted.
 - **Rich's plan for Fri 18 Dec:** 10:00 results check (cost per lead and leads since videos went live); Zenoti full-year pull and analysis; split the Starter Pack ad set into single-video ads; add Jon's new ads / Crunch ad if they've arrived; draft over-50s ad angles.
+
+## Action plan (set 18 Dec 2026, runs to 14 Jan)
+
+**Goal:** bring cost per lead back down (now ~$32–36 Starter Pack, ~$95 Christmas) with fresh creative and cleaner comments, and go into January with a clear offer.
+
+### 1. This week (Fri 18 Dec)
+- Rich: results check since the Christmas funnel videos went live.
+- Rich: Zenoti full-year export (Starter Packs/month and Starter Pack → membership conversion, by club). Claude analyses it against Mike's figures and seasonality.
+- Rich: split the Starter Pack ad set into single-video ads.
+- Rich: draft over-50s ad angles and the ad set plan.
+- Rich: chase Jon for the videos, event details and the payment-link answer.
+
+### 2. Before Christmas (21–24 Dec)
+- Rich: add December sales to the weekly board (Mon 21).
+- Rich: launch Jon's new Starter Pack ads (single-video) and the Crunch "gym closed?" awareness ad (~$5/day, 7 days) as they land.
+- Rich: share the Zenoti analysis with Mike and Jon before the 30 Dec call.
+- Jon: new ads, Crunch video, Reps & Resolutions details, payment-link answer, manager lead feedback.
+- Mike: New Year offer yes/no (and what, e.g. membership + PT bundle).
+
+### 3. Between Christmas and New Year (28–31 Dec)
+- If a New Year offer is agreed: Claude turns the Christmas funnel into the New Year offer (copy, countdown, styling), and Rich builds the ads, ready for 1 Jan.
+- Wed 30 Dec: call with Mike and Jon (Zenoti analysis, New Year offer, creative, events).
+- Thu 31 Dec: stop the Christmas ads; move the budget to the Starter Pack (or the New Year offer). Claude removes the Christmas styling and countdown.
+
+### 4. Early January (1–14 Jan)
+- Run the New Year push (Starter Pack, plus the New Year offer if agreed).
+- Reps & Resolutions events (Manteca, Stockton, date TBC): ads only if they drive people into the clubs.
+- Build the "Starter Pack shy" funnel once the messaging is agreed. Test the over-50s ad set and a small awareness budget.
+- Wed 14 Jan: bi-weekly call. Review cost per lead and Starter Pack sales vs December.
