@@ -387,3 +387,26 @@ New Orbit board built by Mission Control on 21 Dec: 7 sections, 42 metrics. The 
 - 2025 Sales-Accrual export (Membership + Package, all clubs): 6,708 rows, all "Sale", all created by "admin support", invoice prefixes IMAM/IMCN/IMFC/IMFA/IRFC/MPB = records imported when NVF moved onto Zenoti. $7.6k total for the year (almost all $0). No Starter Pass items, no recurring dues.
 - Conclusion: NVF went live on Zenoti around 1 Jan 2026. 2025 Zenoti data is NOT real sales and must not go on the scorecard. 2025 figures have to come from the previous system (ask Mike).
 - Imports also spill into 2026: 465 imported Sale rows dated 1–19 Jan 2026 (204 are paid memberships). On the board, week of 12 Jan has 17 of its 81 new members as imports and week of 19 Jan has 3 of 103. Revenue impact is tiny ($1.8k across all imports). From 26 Jan onwards the data is clean.
+
+## 2026 performance read (21 Dec 2026, Zenoti Sales-Accrual excl. imports + Meta spend)
+| Month | Total rev | New paid members | New member rev | Starter Passes | PIF | Meta spend | $/new member |
+|---|---|---|---|---|---|---|---|
+| Jan* | 218k | 245 | 15.8k | 91 | 32 | 2,492 | 10.2 |
+| Feb | 356k | 337 | 24.4k | 176 | 59 | 3,094 | 9.2 |
+| Mar | 355k | 385 | 25.2k | 162 | 64 | 3,254 | 8.5 |
+| Apr | 355k | 337 | 23.7k | 167 | 49 | 2,738 | 8.1 |
+| May | 357k | 388 | 27.3k | 137 | 97 | 3,576 | 9.2 |
+| Jun | 357k | 397 | 25.8k | 161 | 159 | 2,877 | 7.2 |
+| Jul | 348k | 376 | 22.9k | 151 | 88 | 3,038 | 8.1 |
+| Aug | 359k | 415 | 26.0k | 226 | 55 | 3,060 | 7.4 |
+| Sep | 364k | 385 | 32.0k | 161 | 61 | 2,937 | 7.6 |
+| Oct | 354k | 332 | 22.9k | 161 | 47 | 3,045 | 9.2 |
+| Nov | 358k | 318 | 31.1k | 163 | 60 | 2,531 | 8.0 |
+| Dec (1–17) | 183k | 219 | 24.5k | 88 | 64 | 2,024 (to 20th) | 9.2 |
+*Jan = first month on Zenoti, partial.
+- Revenue flat ~$355k/month Feb–Nov. Not declining.
+- New members dipped Oct/Nov (332/318), Dec on pace ~400. Starter Passes steady ~160/month; Aug (226) was the outlier Mike measured against.
+- New member revenue highest in Nov ($31k) and Dec on pace for ~$45k (PIF/Christmas).
+- 2026 shows summer (Jun–Aug) as the strongest new-member period and Oct–Nov weakest: opposite of Mike's usual pattern. One year only.
+- Starter Pass to Member % ~25–33% most months; early-Nov weeks very low (Manteca 4.6%, Stockton 8.8%) but small sample and name-matching can miss phone sales. Recheck with full data.
+- Weekly Zenoti pull reminder: Mondays 08:55 UK (trig_01PYwhrndF6EQcsUwJ3Gjtg4).
