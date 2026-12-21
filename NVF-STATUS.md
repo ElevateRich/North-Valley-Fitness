@@ -382,3 +382,8 @@ New Orbit board built by Mission Control on 21 Dec: 7 sections, 42 metrics. The 
 - **Monday routine:** Rich exports the Sales-Accrual for last Mon–Sun and drops it in a session. The script gives the values plus a Mission Control prompt. Rich pastes the prompt into Mission Control. Conversion and membership base are filled monthly.
 - **Backfill:** 2026 prompts generated 21 Dec (weeks 12 Jan – 7 Dec 2026). Still needed: Sales-Accrual exports for Jan–Jun 2024, Jul–Dec 2024, Jan–Jun 2025, Jul–Dec 2025, plus 18–20 Dec 2026.
 - Weekly Total Revenue is lumpy because dues bill mostly on the 1st, 15th and 28th. Compare months, or 4-week averages, for trends.
+
+## Zenoti history check (21 Dec 2026)
+- 2025 Sales-Accrual export (Membership + Package, all clubs): 6,708 rows, all "Sale", all created by "admin support", invoice prefixes IMAM/IMCN/IMFC/IMFA/IRFC/MPB = records imported when NVF moved onto Zenoti. $7.6k total for the year (almost all $0). No Starter Pass items, no recurring dues.
+- Conclusion: NVF went live on Zenoti around 1 Jan 2026. 2025 Zenoti data is NOT real sales and must not go on the scorecard. 2025 figures have to come from the previous system (ask Mike).
+- Imports also spill into 2026: 465 imported Sale rows dated 1–19 Jan 2026 (204 are paid memberships). On the board, week of 12 Jan has 17 of its 81 new members as imports and week of 19 Jan has 3 of 103. Revenue impact is tiny ($1.8k across all imports). From 26 Jan onwards the data is clean.
