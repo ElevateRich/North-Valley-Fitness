@@ -419,3 +419,11 @@ New Orbit board built by Mission Control on 21 Dec: 7 sections, 42 metrics. The 
 - August Starter Pass spike (226): spend, reach and price same as July; all 3 clubs rose. Cause unknown, ask Mike/Jon.
 - Meta reach fell 424k (Aug) -> 178k (Nov) after the move to lead-form campaigns: a possible clue to the autumn dip in new members.
 - Spend vs results: no clear link, because spend stayed within $2.5-3.6k. A 6-8 week higher-spend test is proposed.
+
+## Rules for client decks (from Rich, 21 Dec 2026)
+- Everything in a deck is visible to the client, speaker notes included. No internal coaching notes ("Mike may ask...", "don't argue..."). Write every note as if Mike is reading it.
+- Always show the workings: how each figure is calculated and where it comes from. Put the method in small print on the slide.
+- "Cost per new member" is BLENDED: total Meta spend / all new paid members (Feb-Nov 2026: $30,150 / 3,670 = $8.20). Always label it blended and keep it separate from funnel cost per lead ($28-36 in Dec).
+- Insight sources for ads are wider than the F5 Bot/Reddit report: front-desk conversations, chats with members, exit surveys, ad comments and DMs.
+- Cancellations: Rich has asked Zenoti which report they recommend. Don't describe it as "Zenoti sending a report".
+- Ask NVF whether they have a cancellation/exit survey and whether we can see the answers.
