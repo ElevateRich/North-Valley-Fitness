@@ -410,3 +410,12 @@ New Orbit board built by Mission Control on 21 Dec: 7 sections, 42 metrics. The 
 - 2026 shows summer (Jun–Aug) as the strongest new-member period and Oct–Nov weakest: opposite of Mike's usual pattern. One year only.
 - Starter Pass to Member % ~25–33% most months; early-Nov weeks very low (Manteca 4.6%, Stockton 8.8%) but small sample and name-matching can miss phone sales. Recheck with full data.
 - Weekly Zenoti pull reminder: Mondays 08:55 UK (trig_01PYwhrndF6EQcsUwJ3Gjtg4).
+
+## 30 Dec deck findings (21 Dec 2026)
+- Deck: https://claude.ai/artifact/Xykwe1QZFdvABRFJLNQkwA (v1 built; refresh after the 28 Dec Zenoti pull).
+- Christmas offer in Zenoti = "Holiday Basic 12 Month PIF" (39) + "Holiday Lifestyle 12 Month PIF" (11): 50 sales, $26.3k since 16 Nov. Jon to confirm.
+- Starter Pass -> member within 30 days: 26.3% for 2026 (matched on member code or full name; same result both ways). 1-16 Nov 19%.
+- Retention of monthly joiners Feb-Jul: 89/85/77/71/65/61% at months 1-6. Rough LTV $600-650. Estimate until Zenoti cancellation report.
+- August Starter Pass spike (226): spend, reach and price same as July; all 3 clubs rose. Cause unknown, ask Mike/Jon.
+- Meta reach fell 424k (Aug) -> 178k (Nov) after the move to lead-form campaigns: a possible clue to the autumn dip in new members.
+- Spend vs results: no clear link, because spend stayed within $2.5-3.6k. A 6-8 week higher-spend test is proposed.
