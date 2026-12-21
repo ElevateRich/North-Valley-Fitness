@@ -427,3 +427,9 @@ New Orbit board built by Mission Control on 21 Dec: 7 sections, 42 metrics. The 
 - Insight sources for ads are wider than the F5 Bot/Reddit report: front-desk conversations, chats with members, exit surveys, ad comments and DMs.
 - Cancellations: Rich has asked Zenoti which report they recommend. Don't describe it as "Zenoti sending a report".
 - Ask NVF whether they have a cancellation/exit survey and whether we can see the answers.
+
+## 2026 review sent to Mike (21 Dec 2026)
+- Rich recorded a Loom walkthrough of the deck and emailed Mike (CC Jon) a summary. No PDF attached.
+- The email asked about: 2025 figures; how the 52-53% conversion is measured; August/October local causes and what Modesto does differently; exit surveys; $25 Starter Pack date; New Year offer details; Holiday PIF items; weekly club feedback; OK for the ad spend test ($3k -> $5k/month for 6-8 weeks, ~$2k extra a month); keep the 30 Dec call or move it to January.
+- Corrections made in the email (vs the video): the spend test costs extra; the Nov conversion dip overlaps the funnel launch, so no claim either way; January is low because it was the first Zenoti month.
+- Check before using in ads: whether NVF provides towels.
