@@ -372,3 +372,13 @@ Source: Sales-Accrual export (all 3 clubs) and Memberships export, pulled by Ric
 - **Payment links:** Jon is checking with the managers; unsure Zenoti allows it.
 - **Lead feedback:** the biggest problem is getting leads to answer the phone.
 - **New Year offer:** no confirmation yet (Mike). Jon defers Zenoti and conversion data to Mike.
+
+## Scorecard definitions (set 21 Dec 2026): board "NVF Performance – Weekly"
+New Orbit board built by Mission Control on 21 Dec: 7 sections, 42 metrics. The old "Zenoti Manual Input Weekly Club" board is kept as an archive and is no longer filled in. Its "Club sales" figures came from the Zenoti Memberships screen, which only holds Starter Passes and PT packages, not gym memberships.
+- **Source:** Zenoti **Sales-Accrual** export, all 3 clubs, by Sale Date. Weeks run Monday to Sunday. Figures come from `scripts/nvf_weekly.py` (definitions are in the script header).
+- **Total Revenue** = every row, ex tax (new sales + recurring dues; membership items only, as exported). **New Members / New Member Revenue** = Sale Type "Sale", Core / Premium / Core PIF / Premium PIF. **Starter Passes** = item "Starter Pass". **Paid in Full Sales** = Core and Premium PIF. **New Insurance Members** and **New PT Revenue** are kept separate. **Starter Pass to Member %** = joined within 30 days, matched by name, filled 30 days late.
+- **Meta** (linked in Orbit, NVF ad account): Marketing Spend = whole account; Starter Pack = campaign name contains "starter"; Promotions = campaign name contains "promo" or "christmas". **Every future promotion campaign must include "Promo" in its name.**
+- **First Meta spend in the NVF ad account: 23 Dec 2025** ($268 in Dec 2025, $2,492 in Jan 2026). Ask Mike whether there was any paid marketing before that.
+- **Monday routine:** Rich exports the Sales-Accrual for last Mon–Sun and drops it in a session. The script gives the values plus a Mission Control prompt. Rich pastes the prompt into Mission Control. Conversion and membership base are filled monthly.
+- **Backfill:** 2026 prompts generated 21 Dec (weeks 12 Jan – 7 Dec 2026). Still needed: Sales-Accrual exports for Jan–Jun 2024, Jul–Dec 2024, Jan–Jun 2025, Jul–Dec 2025, plus 18–20 Dec 2026.
+- Weekly Total Revenue is lumpy because dues bill mostly on the 1st, 15th and 28th. Compare months, or 4-week averages, for trends.
