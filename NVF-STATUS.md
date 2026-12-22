@@ -445,3 +445,10 @@ New Orbit board built by Mission Control on 21 Dec: 7 sections, 42 metrics. The 
 - Lead emails are working: Rich's inbox matched Meta for 16-22 Dec (19 Starter Pack, 3 Christmas). Starter Pack ~$24/lead last 7 days; Christmas ~$71/lead over 7-22 Dec.
 - Jon sent two more ad videos in Slack; Rich added them. New ads are live in all three locations: about five ads per ad set, except the Stockton "Has your gym closed?" ad set. Cost per lead improving again over the last few days.
 - To watch: Christmas cost per lead by ~27 Dec (if still over $60, move its budget to the Starter Pack); clubs calling leads within 24 hours over Christmas.
+
+## Zenoti push failing (found 22 Dec 2026)
+- Every funnel lead since ~10 Nov (about 139 emails, Starter Pack, Black Friday and Christmas) failed to create a Zenoti guest: "Zenoti POST /guests (HTTP 400, code 502): referral_source is mandatory". The lead emails still went out with all details and "please add them by hand".
+- Lead emails land in Rich's Outlook folder "$20 Starter Pack Leads" (a rule; 138 unread). Christmas lead emails go to the Inbox.
+- Fix: set zenoti.referralSourceId in src/clients/nvf.ts (Tommy0550/nvf), which adds referral.referral_source.id to the guest body. We need the ID of the referral source to use (e.g. "Facebook"/"Online"). Zenoti's API endpoints for listing referral sources weren't found (tried 10). Ask Mike/Jon or Zenoti support for the name and ID.
+- Check route added: https://join.northvalleyfitness.com/api/zenoti/nvf/referral-sources (read-only).
+- Ask the clubs whether they've been adding these leads to Zenoti by hand.
