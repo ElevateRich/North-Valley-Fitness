@@ -440,3 +440,8 @@ New Orbit board built by Mission Control on 21 Dec: 7 sections, 42 metrics. The 
 - Stockton: Jacuzzi and massage chairs included.
 - Basic: home club and gym equipment, no pool or sauna.
 - Funnels updated 22 Dec: compression boots not mentioned at all (Rich: a $15 price makes the offer look weaker); Christmas page lists massage chairs at Stockton only (Modesto's may be part of the Lifestyle Plus recovery area, to confirm).
+
+## Lead check and new ads (22 Dec 2026)
+- Lead emails are working: Rich's inbox matched Meta for 16-22 Dec (19 Starter Pack, 3 Christmas). Starter Pack ~$24/lead last 7 days; Christmas ~$71/lead over 7-22 Dec.
+- Jon sent two more ad videos in Slack; Rich added them. New ads are live in all three locations: about five ads per ad set, except the Stockton "Has your gym closed?" ad set. Cost per lead improving again over the last few days.
+- To watch: Christmas cost per lead by ~27 Dec (if still over $60, move its budget to the Starter Pack); clubs calling leads within 24 hours over Christmas.
