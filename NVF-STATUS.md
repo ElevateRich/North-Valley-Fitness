@@ -454,3 +454,28 @@ New Orbit board built by Mission Control on 21 Dec: 7 sections, 42 metrics. The 
 - Ask the clubs whether they've been adding these leads to Zenoti by hand.
 - Timeline (checked 22 Dec): Zenoti worked until 10 Nov 18:47 UTC (Adrian Victoriano got a guest + opportunity ID). First failure 10 Nov 23:50 UTC (Dimario Quintana). Every lead since then has failed, about 135–140 real leads across Starter Pack, Black Friday and Christmas. No funnel code was deployed 9–12 Nov, so the change most likely happened on NVF's Zenoti side (a setting that made referral source mandatory). Not confirmed.
 - Email delivery: each lead email is one message to the club plus CC Mike, Jon and Rich. Rich has received every one. Stockton replied "done" to a lead email on 23 Nov, so Stockton receives them. There's no direct proof yet for Manteca or Modesto. A Resend dashboard check (Tom's login) or a confirmation from the clubs would settle it.
+
+## Rich & Tom internal call, Tue 22 Dec 2026 (AM)
+**URGENT: lead notification fault (Zenoti)**
+- It felt unusually quiet on Starter Pack lead emails for the last few days or week, so Rich and Claude dug in.
+- What we found (correcting the call notes): the lead emails ARE being sent on every signup (one email to the club, CC Mike, Jon and Rich). Rich's copies were going into his Outlook folder "$20 Starter Pack Leads". The real fault is Zenoti: since 10 Nov (~3:50pm Pacific), Zenoti has rejected every funnel lead ("referral_source is mandatory"), about 135–140 people across Starter Pack, Black Friday and Christmas. None of them are in Zenoti guest check-in unless added by hand.
+- Proven that emails land: Rich (all) and Stockton (replied 23 Nov). Not proven: Manteca, Modesto, Mike, Jon.
+- Why it matters: the email is now the only route to the clubs. If it's missed and nobody checks guest registrations, people aren't called, no payment is taken, nothing converts. This may explain part of the recent dip (not proven).
+- Mike most likely doesn't know. The team hasn't been told yet.
+- Fix: either Mike gives us a referral source (plus its ID) and we add it to the funnel (one-line change), or NVF switches "referral source mandatory" off in Zenoti. Backlog: add the missed leads by hand or call them from the emails. We may be able to re-send them to Zenoti automatically after the fix (test on one first).
+- Message to NVF framing: "we noticed it's been quiet on lead notifications, did a deep dive, here's what we found and the fix".
+
+**Performance context**
+- Mike was unhappy on the last call about results since the funnel.
+- Rich's 29-minute Loom: 2026 performance (revenue roughly flat at ~$355k/month, August spike, dip towards year end), corrections, and what needs to change.
+- All of Jon's new creatives are live. Watch for the Starter Pack cost per lead to come down. Jon's new files reviewed (done).
+
+**To-dos**
+Rich:
+- [ ] Diagnose and fix the Zenoti lead fault. ASAP.
+- [ ] Check whether the clubs (Manteca, Modesto) plus Mike and Jon receive the lead emails; if not, whether they check guest registrations.
+- [ ] Message Mike and the team: what we found, the impact, the fix, and calling back missed leads since 10 Nov.
+- [ ] Watch the Starter Pack cost per lead now Jon's new creatives are live.
+- [ ] 31 Dec: stop the Christmas ads and remove the funnel's Christmas styling and countdown (reminder set).
+Tom:
+- [ ] Help with the Zenoti fix if he can (he has the Resend login, which could confirm delivery to each club).
