@@ -433,3 +433,10 @@ New Orbit board built by Mission Control on 21 Dec: 7 sections, 42 metrics. The 
 - The email asked about: 2025 figures; how the 52-53% conversion is measured; August/October local causes and what Modesto does differently; exit surveys; $25 Starter Pack date; New Year offer details; Holiday PIF items; weekly club feedback; OK for the ad spend test ($3k -> $5k/month for 6-8 weeks, ~$2k extra a month); keep the 30 Dec call or move it to January.
 - Corrections made in the email (vs the video): the spend test costs extra; the Nov conversion dip overlaps the funnel launch, so no claim either way; January is low because it was the first Zenoti month.
 - Check before using in ads: whether NVF provides towels.
+
+## Jon's amenity answers (email, 21 Dec 2026)
+- Starter Pack: unlimited access to everything during the trial.
+- Modesto recovery amenities: Lifestyle Plus only (the tier above Lifestyle). Compression boots are $15 a session.
+- Stockton: Jacuzzi and massage chairs included.
+- Basic: home club and gym equipment, no pool or sauna.
+- Funnels updated 22 Dec: boots shown as $15 a session on both pages; Christmas page lists massage chairs at Stockton only (Modesto's may be part of the Lifestyle Plus recovery area, to confirm).
