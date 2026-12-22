@@ -479,3 +479,9 @@ Rich:
 - [ ] 31 Dec: stop the Christmas ads and remove the funnel's Christmas styling and countdown (reminder set).
 Tom:
 - [ ] Help with the Zenoti fix if he can (he has the Resend login, which could confirm delivery to each club).
+
+## Decision (Rich, 22 Dec 2026): leave the Zenoti fix until the new year
+- For now we rely on the lead emails (club + Mike, Jon, Rich). No funnel change before the new year.
+- Rich's own copies are fine: an Outlook rule files them in "$20 Starter Pack Leads".
+- Still to confirm: that Manteca, Modesto, Mike and Jon see the emails (only Stockton proven), and that the clubs know funnel leads are not in Zenoti guest check-in, so they work from the emails.
+- New year: automate it fully (emails + Zenoti) by adding the Zenoti referral source ID (from Mike or Zenoti support). Then decide whether to back-fill the ~135–140 leads since 10 Nov.
