@@ -439,4 +439,4 @@ New Orbit board built by Mission Control on 21 Dec: 7 sections, 42 metrics. The 
 - Modesto recovery amenities: Lifestyle Plus only (the tier above Lifestyle). Compression boots are $15 a session.
 - Stockton: Jacuzzi and massage chairs included.
 - Basic: home club and gym equipment, no pool or sauna.
-- Funnels updated 22 Dec: boots shown as $15 a session on both pages; Christmas page lists massage chairs at Stockton only (Modesto's may be part of the Lifestyle Plus recovery area, to confirm).
+- Funnels updated 22 Dec: compression boots not mentioned at all (Rich: a $15 price makes the offer look weaker); Christmas page lists massage chairs at Stockton only (Modesto's may be part of the Lifestyle Plus recovery area, to confirm).
