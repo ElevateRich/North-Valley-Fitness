@@ -2,6 +2,14 @@
 
 Last updated: 2026-12-04
 
+## Key contacts and lead email addresses
+- Stockton club: stockton@northvalleyfitness.com
+- Manteca club: manteca@northvalleyfitness.com
+- Modesto club: modesto@northvalleyfitness.com
+- Mike (owner): mike@northvalleyfitness.com
+- Jon (marketing contact, spelled "Jon"): jonathon@northvalleyfitness.com
+- Every lead email goes from leads@elevate-pages.com to the club the person picked, CC Mike, Jon and Rich (rich@elevate-digital-solutions.com). Set in src/clients/nvf.ts (Tommy0550/nvf).
+
 ## How Rich tracks actions
 
 - A daily Slack sweep runs every weekday at 08:12 UK from Rich's Gibbon session. It reads all client channels and Outlook meetings, suggests replies, and keeps the to-do lists.
@@ -485,3 +493,7 @@ Tom:
 - Rich's own copies are fine: an Outlook rule files them in "$20 Starter Pack Leads".
 - Still to confirm: that Manteca, Modesto, Mike and Jon see the emails (only Stockton proven), and that the clubs know funnel leads are not in Zenoti guest check-in, so they work from the emails.
 - New year: automate it fully (emails + Zenoti) by adding the Zenoti referral source ID (from Mike or Zenoti support). Then decide whether to back-fill the ~135–140 leads since 10 Nov.
+
+## 22 Dec 2026: pre-Christmas email sent
+- Rich emailed Mike and all three clubs (CC Tom): confirm each club receives the Christmas and Starter Pack lead emails (check spam); work from the emails because funnel leads aren't in Zenoti; call back recent leads; referral source needed for the new year fix.
+- Waiting on: replies from each club and Mike.
