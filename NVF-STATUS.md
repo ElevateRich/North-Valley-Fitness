@@ -497,3 +497,9 @@ Tom:
 ## 22 Dec 2026: pre-Christmas email sent
 - Rich emailed Mike and all three clubs (CC Tom): confirm each club receives the Christmas and Starter Pack lead emails (check spam); work from the emails because funnel leads aren't in Zenoti; call back recent leads; referral source needed for the new year fix.
 - Waiting on: replies from each club and Mike.
+
+## Rich & Jane 1:1, 23 Dec 2026
+- Christmas offer page is live with an auto-set sticky countdown timer (same format as VM).
+- Funnel revamped this week.
+- Since then: a couple more Christmas offer leads, and cost per lead has come down a little.
+- For the record: the NVF performance dip earlier in 2026 was named in the year-end review as one of the biggest challenges and learning curves of the year.
